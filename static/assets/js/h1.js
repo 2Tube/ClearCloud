@@ -169,8 +169,8 @@ document.addEventListener("DOMContentLoaded", event => {
 const SplashT = [
   "Welcome to Clear Cloud Proxy",
   "Fastest growing proxy server",
-  "Made by 2Tube",
-  "Check out WAVE :)",
+  "Made by Kuz.kash",
+  "Check out qwertywave.vercel.app :)",
   "Thanks for using the site",
   "Check out the settings page",
   "EFN ERN IS COOL",
